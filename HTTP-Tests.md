@@ -28,14 +28,67 @@ $response = $this->loginAs($user)->get('/uri');
 $crawler = $response->getCrawler();
 ```
 
-### Response assertions
+## Assertions
+
+* [assertOk](#assertOk)
+* [assertNotFound](#assertNotFound)
+* [assertForbidden](#assertForbidden)
+* [assertUnauthorized](#assertUnauthorized)
+* [assertSee](#assertSee)
+* [assertDontSee](#assertDontSee)
+* [assertExactJson](#assertExactJson)
+* [assertViewIs](#assertViewIs)
+
+### assertOk
+Assert that the response has a 200 status code
 
 ```php
 $response->assertOk();
+```
+
+### assertNotFound
+Assert that the response has a not found status code
+
+```php
 $response->assertNotFound();
+```
+
+### assertForbidden
+Assert that the response has a forbidden status code
+
+```php
 $response->assertForbidden();
+```
+
+### assertUnauthorized
+Assert that the response has a forbidden status code
+
+```php
 $response->assertUnauthorized();
+```
+
+### assertSee
+Assert that the given string is contained within the response
+
+```php
 $response->assertSee('Assert that response content has this text');
+```
+### assertDontSee
+Assert that the given string is not contained within the response
+
+```php
 $response->assertDontSee('Assert that response content does not have this text');
+```
+### assertExactJson
+Assert that the response contains an exact match of the given JSON data
+
+```php
 $response->assertExactJson(['id' => 30, 'name' => 'dummy']);
+```
+
+### assertViewIs
+Assert that the given view was returned by the route
+
+```php
+$response->assertViewIs('expected_view.html.twig);
 ```
