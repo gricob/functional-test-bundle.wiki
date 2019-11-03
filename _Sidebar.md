@@ -1,5 +1,5 @@
 **Documentation**
 
-* [Making HTTP requests](https://github.com/gricob/functional-test-bundle/wiki/Making-HTTP-requests)
+* [HTTP Tests](https://github.com/gricob/functional-test-bundle/wiki/HTTP-Tests)
 * [Database interaction](https://github.com/gricob/symfony-webtest-bundle/wiki/Database-interaction)
-* [Console interaction](https://github.com/gricob/symfony-webtest-bundle/wiki/Console-interaction)
+* [Console Tests](https://github.com/gricob/symfony-webtest-bundle/wiki/Console-Tests)
