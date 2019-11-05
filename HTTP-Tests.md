@@ -90,7 +90,7 @@ Assert that the given string is not contained within the response
 $response->assertDontSee('Assert that response content does not have this text');
 ```
 
-### assertDontSee
+### assertDontSeeAny
 Assert that the given strings are not contained within the response
 
 ```php
