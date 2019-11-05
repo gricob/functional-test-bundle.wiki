@@ -35,7 +35,9 @@ $crawler = $response->getCrawler();
 * [assertForbidden](#assertForbidden)
 * [assertUnauthorized](#assertUnauthorized)
 * [assertSee](#assertSee)
+* [assertSeeAll](#assertSeeAll)
 * [assertDontSee](#assertDontSee)
+* [assertDontSeeAny](#assertDontSeeAny)
 * [assertExactJson](#assertExactJson)
 * [assertViewIs](#assertViewIs)
 
@@ -73,12 +75,28 @@ Assert that the given string is contained within the response
 ```php
 $response->assertSee('Assert that response content has this text');
 ```
+
+### assertSeeAll
+Assert that the given strings are contained within the response
+
+```php
+$response->assertSeeAll(['First needle', 'Second needle']);
+```
+
 ### assertDontSee
 Assert that the given string is not contained within the response
 
 ```php
 $response->assertDontSee('Assert that response content does not have this text');
 ```
+
+### assertDontSee
+Assert that the given strings are not contained within the response
+
+```php
+$response->assertDontSeeAny(['First needle', 'Second needle']);
+```
+
 ### assertExactJson
 Assert that the response contains an exact match of the given JSON data
 
