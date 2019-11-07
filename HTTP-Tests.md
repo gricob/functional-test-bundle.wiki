@@ -34,6 +34,7 @@ $crawler = $response->getCrawler();
 * [assertNotFound](#assertNotFound)
 * [assertForbidden](#assertForbidden)
 * [assertUnauthorized](#assertUnauthorized)
+* [assertRedirect](#assertRedirect)
 * [assertSee](#assertSee)
 * [assertSeeAll](#assertSeeAll)
 * [assertDontSee](#assertDontSee)
@@ -67,6 +68,15 @@ Assert that the response has a forbidden status code
 
 ```php
 $response->assertUnauthorized();
+```
+
+### assertRedirect
+Assert that the response is a redirect. If a redirect url is provided assert that the redirect location match that url.
+
+```php
+$response->assertRedirect();
+
+$response->assertRedirect('/your-url');
 ```
 
 ### assertSee
